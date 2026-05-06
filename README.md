@@ -1,16 +1,45 @@
-# qr_code_app
+# QR Generator & Scanner
 
-A new Flutter project.
+A Flutter application for generating and scanning QR codes.
+
+## Features
+
+- **QR Code Generator**: Generate QR codes from text input
+- **QR Code Scanner**: Scan QR codes using camera
+- **Read from Image**: Pick and read QR codes from gallery images
+- **Copy to Clipboard**: Copy scanned QR code content
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK 3.9.2 or higher
+- Android SDK / iOS SDK
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   flutter pub get
+   ```
+
+### Run
+
+```bash
+flutter run
+```
+
+### Build APK
+
+```bash
+flutter build apk --debug
+```
+
+## Dependencies
+
+- `mobile_scanner`: QR code scanning
+- `qr_flutter`: QR code generation
+- `image_picker`: Pick images from gallery
+- `path_provider`: File system access
+- `permission_handler`: Runtime permissions
